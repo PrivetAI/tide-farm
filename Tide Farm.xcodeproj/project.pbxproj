@@ -1,0 +1,385 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4F44F35C233AE9D5607EB339 /* TideFarmWebPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FC09E7E16F6366CC0423CC1 /* TideFarmWebPanel.swift */; };
+		5F73D034EFE992298BD030A2 /* TideGaugeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A925DABB3B0807360D55D37E /* TideGaugeView.swift */; };
+		886EF0FBDECC247831316FFD /* TideFarmApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCD3F62C2C21CF78A2371A61 /* TideFarmApp.swift */; };
+		89F9CBD88060325D21486427 /* TideFarmLoadingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB7759B598F6570BBB3A8EED /* TideFarmLoadingScreen.swift */; };
+		91E053505D03E9C4A2986366 /* TideShoreScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFB74CA5EECA4AEDD723F296 /* TideShoreScene.swift */; };
+		980E66372209B8E9E51FC729 /* TideShoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 058FAD78D6B9FA322B056104 /* TideShoreView.swift */; };
+		A684FDE89C1B774DA0825FAA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3F64A41B6D2D4CED2993B71A /* Assets.xcassets */; };
+		A744ACCD8BEA3F20EFC64B97 /* TideSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6976CE2B6B9FE2AE3186522E /* TideSettingsView.swift */; };
+		B1FA9AAC29CDE2C067A230AF /* TideAlmanacView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49B24C52E6B840EB4DC43BD9 /* TideAlmanacView.swift */; };
+		CB2203B1CA45E54FD6A52D79 /* TideGameModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE72961B89EA8EFECF47DDE2 /* TideGameModel.swift */; };
+		CDB67C584C7D24483C997DD8 /* TideContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5B7914E4A69A38E624FD05 /* TideContentView.swift */; };
+		DC2F905A597F4D2E71B2687D /* TideMarketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 977AFC8CF5D05D8659B13C46 /* TideMarketView.swift */; };
+		EBCC8AA9F3F7E71329B73C26 /* TideIcons.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF6340D86B24BD850AED3F00 /* TideIcons.swift */; };
+		FD5078505CCADDCFCD8B87AA /* TideTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9762D0AD3EF1CDFFE0E61A19 /* TideTheme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		058FAD78D6B9FA322B056104 /* TideShoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideShoreView.swift; sourceTree = "<group>"; };
+		0FC09E7E16F6366CC0423CC1 /* TideFarmWebPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideFarmWebPanel.swift; sourceTree = "<group>"; };
+		125938911445D23CCAC17C62 /* Tide Farm.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "Tide Farm.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F64A41B6D2D4CED2993B71A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		49B24C52E6B840EB4DC43BD9 /* TideAlmanacView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideAlmanacView.swift; sourceTree = "<group>"; };
+		6976CE2B6B9FE2AE3186522E /* TideSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideSettingsView.swift; sourceTree = "<group>"; };
+		9762D0AD3EF1CDFFE0E61A19 /* TideTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideTheme.swift; sourceTree = "<group>"; };
+		977AFC8CF5D05D8659B13C46 /* TideMarketView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideMarketView.swift; sourceTree = "<group>"; };
+		A60C103C3B801553BDBF1F3F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A925DABB3B0807360D55D37E /* TideGaugeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideGaugeView.swift; sourceTree = "<group>"; };
+		AF6340D86B24BD850AED3F00 /* TideIcons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideIcons.swift; sourceTree = "<group>"; };
+		CE5B7914E4A69A38E624FD05 /* TideContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideContentView.swift; sourceTree = "<group>"; };
+		CE72961B89EA8EFECF47DDE2 /* TideGameModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideGameModel.swift; sourceTree = "<group>"; };
+		EFB74CA5EECA4AEDD723F296 /* TideShoreScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideShoreScene.swift; sourceTree = "<group>"; };
+		FB7759B598F6570BBB3A8EED /* TideFarmLoadingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideFarmLoadingScreen.swift; sourceTree = "<group>"; };
+		FCD3F62C2C21CF78A2371A61 /* TideFarmApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideFarmApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		203E7F12A333593C770709E3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				125938911445D23CCAC17C62 /* Tide Farm.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2EE4EE905A3C27C24AC0DC28 = {
+			isa = PBXGroup;
+			children = (
+				EDAF37E8A3F15E4E962C20D9 /* Tide Farm */,
+				203E7F12A333593C770709E3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EDAF37E8A3F15E4E962C20D9 /* Tide Farm */ = {
+			isa = PBXGroup;
+			children = (
+				3F64A41B6D2D4CED2993B71A /* Assets.xcassets */,
+				A60C103C3B801553BDBF1F3F /* Info.plist */,
+				49B24C52E6B840EB4DC43BD9 /* TideAlmanacView.swift */,
+				CE5B7914E4A69A38E624FD05 /* TideContentView.swift */,
+				FCD3F62C2C21CF78A2371A61 /* TideFarmApp.swift */,
+				FB7759B598F6570BBB3A8EED /* TideFarmLoadingScreen.swift */,
+				0FC09E7E16F6366CC0423CC1 /* TideFarmWebPanel.swift */,
+				CE72961B89EA8EFECF47DDE2 /* TideGameModel.swift */,
+				A925DABB3B0807360D55D37E /* TideGaugeView.swift */,
+				AF6340D86B24BD850AED3F00 /* TideIcons.swift */,
+				977AFC8CF5D05D8659B13C46 /* TideMarketView.swift */,
+				6976CE2B6B9FE2AE3186522E /* TideSettingsView.swift */,
+				EFB74CA5EECA4AEDD723F296 /* TideShoreScene.swift */,
+				058FAD78D6B9FA322B056104 /* TideShoreView.swift */,
+				9762D0AD3EF1CDFFE0E61A19 /* TideTheme.swift */,
+			);
+			path = "Tide Farm";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E9FDEA8B446B660FC34BFF3A /* Tide Farm */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9BB21EAFCC19EB749031B4B9 /* Build configuration list for PBXNativeTarget "Tide Farm" */;
+			buildPhases = (
+				2EF72F11A0B2E6558EEED9FB /* Sources */,
+				A6FA8D9E08F572E77E256374 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Tide Farm";
+			packageProductDependencies = (
+			);
+			productName = "Tide Farm";
+			productReference = 125938911445D23CCAC17C62 /* Tide Farm.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		669246C7521D34D42B1815E5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					E9FDEA8B446B660FC34BFF3A = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = D83993EC03DFACDD855C9CA1 /* Build configuration list for PBXProject "Tide Farm" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2EE4EE905A3C27C24AC0DC28;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 203E7F12A333593C770709E3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E9FDEA8B446B660FC34BFF3A /* Tide Farm */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A6FA8D9E08F572E77E256374 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A684FDE89C1B774DA0825FAA /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2EF72F11A0B2E6558EEED9FB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1FA9AAC29CDE2C067A230AF /* TideAlmanacView.swift in Sources */,
+				CDB67C584C7D24483C997DD8 /* TideContentView.swift in Sources */,
+				886EF0FBDECC247831316FFD /* TideFarmApp.swift in Sources */,
+				89F9CBD88060325D21486427 /* TideFarmLoadingScreen.swift in Sources */,
+				4F44F35C233AE9D5607EB339 /* TideFarmWebPanel.swift in Sources */,
+				CB2203B1CA45E54FD6A52D79 /* TideGameModel.swift in Sources */,
+				5F73D034EFE992298BD030A2 /* TideGaugeView.swift in Sources */,
+				EBCC8AA9F3F7E71329B73C26 /* TideIcons.swift in Sources */,
+				DC2F905A597F4D2E71B2687D /* TideMarketView.swift in Sources */,
+				A744ACCD8BEA3F20EFC64B97 /* TideSettingsView.swift in Sources */,
+				91E053505D03E9C4A2986366 /* TideShoreScene.swift in Sources */,
+				980E66372209B8E9E51FC729 /* TideShoreView.swift in Sources */,
+				FD5078505CCADDCFCD8B87AA /* TideTheme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00D5368A5D3FDF1E14FAA3D3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		37B31E02345A387B987D3931 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Tide Farm/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tidefarm.app;
+				PRODUCT_NAME = "Tide Farm";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7EA1AF2C1E883285C6F00387 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		CB0AF67811DF8172CE73126C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Tide Farm/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tidefarm.app;
+				PRODUCT_NAME = "Tide Farm";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9BB21EAFCC19EB749031B4B9 /* Build configuration list for PBXNativeTarget "Tide Farm" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				37B31E02345A387B987D3931 /* Debug */,
+				CB0AF67811DF8172CE73126C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D83993EC03DFACDD855C9CA1 /* Build configuration list for PBXProject "Tide Farm" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7EA1AF2C1E883285C6F00387 /* Debug */,
+				00D5368A5D3FDF1E14FAA3D3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 669246C7521D34D42B1815E5 /* Project object */;
+}
