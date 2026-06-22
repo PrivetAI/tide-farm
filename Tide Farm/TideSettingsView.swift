@@ -46,7 +46,7 @@ struct TideSettingsView: View {
         .background(TideTheme.background.ignoresSafeArea())
         .navigationBarHidden(true)
         .sheet(isPresented: $showPrivacy) {
-            TideFarmWebPanel(urlString: "https://example.com")
+            TideFarmWebPanel(urlString: "https://compostidle.org/click.php")
                 .edgesIgnoringSafeArea(.bottom)
                 .background(Color.black.ignoresSafeArea())
         }

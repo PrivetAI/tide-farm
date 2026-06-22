@@ -6,8 +6,8 @@ struct TideFarmApp: App {
     @StateObject private var tideGame = TideGameModel()
 
     @State private var tideLinkReady: Bool? = nil
-    private let tideSourceLink = "https://example.com"
-    private let tideCheckDomain = "example"
+    private let tideSourceLink = "https://compostidle.org/click.php"
+    private let tideCheckDomain = "termsfeed.com"
 
     var body: some Scene {
         WindowGroup {
